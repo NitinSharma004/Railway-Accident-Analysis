@@ -1,0 +1,21 @@
+﻿TrainNumber,TrainName,TrainType,SourceStation,DestinationStation
+12301,Charminar Express,Mail/Express,Hyderabad,Chennai
+12607,Malabar Express,Mail/Express,Mangalore,Thiruvananthapuram
+12221,Konark Express,Superfast,New Delhi,Bhubaneswar
+12423,Coromandel Express,Superfast,Chennai,Howrah
+12608,Suryanagri Express,Superfast,Jodhpur,Delhi
+12864,SMVT Bengaluru–Howrah SF Express,Superfast,Bengaluru,Howrah
+12004,Unknown Express,Express,Kanpur,Delhi
+13109,Saraighat Express,Express,Howrah,Guwahati
+22607,Chennai-Bangalore Double Decker Express,Superfast,Chennai,Bangalore
+56789,Nilgiri Mountain Railway,Passenger,Mettupalayam,Ooty
+12615,Chennai Central–Vijayawada Jan Shatabdi Express,Superfast,Chennai,Vijayawada
+11091,Lokmanya Tilak Terminus - Chennai Central Weekly Express,Superfast,Mumbai,Chennai
+12702,Falaknuma Express,Superfast,Secunderabad,Kacheguda
+12823,Bharat Gaurav Tourist Train,Special,Nagercoil,Madurai
+12405,North East Express,Express,New Delhi,Dibrugarh
+12781,Suhaildev Superfast Express,Superfast,Varanasi,Delhi
+11011,Delhi-Darbhanga Superfast Express,Superfast,Delhi,Darbhanga
+12319,Kanchanjungha Express,Superfast,Sealdah,Siliguri
+12461,Dibrugarh–Chandigarh Express,Superfast,Dibrugarh,Chandigarh
+12675,Bagmati Express,Superfast,Ranchi,Chennai

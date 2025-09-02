@@ -1,0 +1,21 @@
+AccidentID,TrainNumber,AccidentDate,Location,Reason
+A1001,12301,2020-05-08,Aurangabad,Run over of migrant workers
+A1002,12607,2021-01-17,Edavai,Parcel van fire
+A1003,12221,2021-05-08,Mahabubabad,Employees run over during inspection
+A1004,12423,2023-06-02,Bahanaga Bazar,Collision with stationary train
+A1005,12608,2023-01-02,Marwar Junction,Coach derailment
+A1006,13109,2021-08-25,Chaygaon,Coach derailment
+A1007,22607,2023-05-15,Bisanattam,Coach derailment
+A1008,56789,2023-06-08,Coonoor,Coach derailment
+A1009,12615,2023-06-09,Chennai Central,Coach derailment
+A1010,11091,2023-06-25,Ondagram,Freight train collision
+A1011,12702,2023-07-07,Yadadri Bhuvanagiri,Coach fire
+A1012,12823,2023-08-26,Madurai,Fire in tourist coach
+A1013,12405,2023-10-11,Buxar,Coach derailment
+A1014,12781,2023-10-31,Prayagraj,Coach derailment
+A1015,11011,2023-11-15,Etawah,Coach fire
+A1016,12319,2024-06-17,Rangapani,Freight collision
+A1017,12461,2024-07-18,Jhilahi,Coach derailment
+A1018,12675,2024-10-11,Kavaraipettai,Coach derailment and fire
+A1019,12864,2025-01-22,Jalgaon,Passengers hit after false alarm
+A1020,12608,2025-03-30,Nergundi,Coach derailment
